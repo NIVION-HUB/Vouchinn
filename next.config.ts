@@ -65,11 +65,17 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   serverExternalPackages: [
-    "firebase-admin",
     "genkit",
+    "@genkit-ai/core",
     "@genkit-ai/googleai",
+    "@genkit-ai/google-genai",
     "@genkit-ai/firebase",
     "@genkit-ai/next",
+    "dotprompt",
+    "handlebars",
+    "@opentelemetry/sdk-node",
+    "@opentelemetry/instrumentation",
+    "firebase-admin",
     "@google-cloud/firestore",
   ],
   /* config options here */
