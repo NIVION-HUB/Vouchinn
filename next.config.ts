@@ -64,6 +64,14 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  serverExternalPackages: [
+    "firebase-admin",
+    "genkit",
+    "@genkit-ai/googleai",
+    "@genkit-ai/firebase",
+    "@genkit-ai/next",
+    "@google-cloud/firestore",
+  ],
   /* config options here */
   typescript: {
     ignoreBuildErrors: true,
